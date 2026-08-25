@@ -1,0 +1,43 @@
+{
+  "fixture_version": "2026.08.25.1",
+  "scenario": "baseline",
+  "user": {"user_id": "user_demo_001", "display_name": "林晓安", "customer_level": "金卡客户", "risk_level": "稳健型"},
+  "accounts": [
+    {"account_id": "acct_checking_001", "type": "CHECKING", "name": "主借记账户", "number": "6222988800001042", "status": "ACTIVE", "opening_balance_minor": 2867534},
+    {"account_id": "acct_savings_001", "type": "SAVINGS", "name": "储蓄账户", "number": "6212988800007731", "status": "ACTIVE", "opening_balance_minor": 8000000}
+  ],
+  "payees": [
+    {"payee_id": "payee_chen_001", "name": "陈明宇", "bank_name": "平安银行", "account_number": "6222988800003206", "route": "INTERNAL"},
+    {"payee_id": "payee_zhou_001", "name": "周若琳", "bank_name": "招商银行", "account_number": "6214830200014288", "route": "EXTERNAL"}
+  ],
+  "bills": [
+    {"bill_id": "bill_water_001", "category": "WATER", "provider": "城市水务", "amount_minor": 8637, "due_offset_days": 12},
+    {"bill_id": "bill_power_001", "category": "ELECTRICITY", "provider": "城市供电", "amount_minor": 23548, "due_offset_days": 16},
+    {"bill_id": "bill_mobile_001", "category": "TELECOM", "provider": "通信服务", "amount_minor": 12900, "due_offset_days": 8},
+    {"bill_id": "bill_platform_001", "category": "PLATFORM", "provider": "生活平台", "amount_minor": 6980, "due_offset_days": 20}
+  ],
+  "credit_card": {
+    "card_id": "card_credit_001", "account_id": "acct_credit_001", "name": "悦享信用卡", "number": "6221558800004826", "status": "ACTIVE", "credit_limit_minor": 5000000,
+    "statement_id": "stmt_202608_001", "statement_amount_minor": 746382, "due_offset_days": 18,
+    "items": [
+      {"merchant": "城市通勤", "category": "TRANSPORT", "amount_minor": 12600, "days_ago": 26},
+      {"merchant": "云端会员", "category": "DIGITAL", "amount_minor": 4500, "days_ago": 21},
+      {"merchant": "乐购超市", "category": "GROCERY", "amount_minor": 38642, "days_ago": 16},
+      {"merchant": "差旅酒店", "category": "TRAVEL", "amount_minor": 690640, "days_ago": 9}
+    ]
+  },
+  "rules": {
+    "rule_version": "rules-1", "single_limit_minor": 5000000, "daily_limit_minor": 10000000,
+    "internal_fee_minor": 0, "external_fee_bps": 10, "external_fee_min_minor": 100, "external_fee_max_minor": 2500
+  },
+  "history": {
+    "days": 75, "salary_minor": 2384367, "salary_day_interval": 30,
+    "merchants": [
+      {"name": "社区便利店", "category": "GROCERY", "base_minor": 3486},
+      {"name": "城市地铁", "category": "TRANSPORT", "base_minor": 600},
+      {"name": "午间餐厅", "category": "DINING", "base_minor": 3280},
+      {"name": "线上商城", "category": "SHOPPING", "base_minor": 17654},
+      {"name": "咖啡工坊", "category": "DINING", "base_minor": 2650}
+    ]
+  }
+}

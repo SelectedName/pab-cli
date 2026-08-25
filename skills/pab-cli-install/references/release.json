@@ -1,0 +1,9 @@
+{
+  "package_name": "pab-cli",
+  "version": "0.1.0",
+  "python_minimum": "3.12",
+  "package_format": "wheel",
+  "package_url": "https://openlist.pi.6742.fun/sd/sqv7wcoF",
+  "sha256": "462f752e65bddaf4df574fa7997c4076cc95c81b7f213c72d425dd0c0d404ab9",
+  "notes": "Synthetic local demo. No real banking or payment side effects."
+}

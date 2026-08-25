@@ -1,0 +1,2 @@
+-- The executable schema is kept in pab_cli.db so bootstrap remains package-portable.
+-- This marker documents the initial schema version reviewed for the demo.

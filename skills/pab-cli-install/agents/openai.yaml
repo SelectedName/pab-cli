@@ -1,0 +1,4 @@
+interface:
+  display_name: "Install pab-cli"
+  short_description: "Install and configure the local pab-cli CLI and MCP client"
+  default_prompt: "Use this skill to install pab-cli from the published package URL, verify it, and configure its MCP stdio client."

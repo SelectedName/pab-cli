@@ -1,0 +1,6 @@
+{
+  "fixture_version": "2026.08.25.1",
+  "scenario": "low-balance",
+  "inherits": "baseline",
+  "account_overrides": {"acct_checking_001": {"opening_balance_minor": 18000}}
+}
